@@ -14,11 +14,7 @@ Comptes rendus du TP1 : *Exemples de systèmes NoSQL : clé-valeur (Redis) et do
 ├── README.md
 ├── redis.md
 ├── mongodb.md
-├── sharding.md
-├── figures/            # schémas utilisés dans les comptes rendus
-└── scripts/
-    ├── insert_films.js     # insère 200 000 films aléatoires (partie 3)
-    └── requetes_films.js   # requêtes de la partie 2
+└── sharding.md
 ```
 
 ## Environnement
